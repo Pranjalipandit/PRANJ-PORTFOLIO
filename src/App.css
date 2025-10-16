@@ -1,0 +1,78 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(180deg, #E0F2F7 0%, #FFFFFF 100%);
+  background-attachment: fixed;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* HEADER */
+.profile-header {
+  text-align: center;
+  padding: 30px 0;
+  background-color: #4682B4;
+  color: white;
+}
+
+.profile-photo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* NAVIGATION */
+.tab-nav {
+  display: flex;
+  justify-content: center;
+  background-color: #386a8a;
+  flex-wrap: wrap;
+}
+
+.tab-nav button {
+  flex: 1;
+  padding: 14px 20px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: bold;
+  background-color: #4682B4;
+  color: white;
+  transition: background 0.3s;
+}
+
+.tab-nav button:hover,
+.tab-nav button.active {
+  background-color: #2e5775;
+}
+
+/* CONTENT */
+.tab-content {
+  display: none;
+  padding: 25px;
+  max-width: 800px;
+  margin: auto;
+  animation: fadeIn 0.6s ease;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+.tab-content img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-top: 15px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
